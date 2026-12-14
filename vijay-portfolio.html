@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vijay Kumar B S — Data & Business Analyst Portfolio</title>
+<title>Vijay Kumar B S — Marketing, SEO & Data Analyst Portfolio</title>
 
 <style>
 :root {
@@ -340,14 +340,6 @@ body::after {
 /* ══════════════════════════════════════
    SKILLS COLUMN
 ══════════════════════════════════════ */
-.skill-group { margin-bottom: 12px; }
-.skill-label {
-  font-size: .58rem; letter-spacing: .16em;
-  text-transform: uppercase; font-weight: 700;
-  color: var(--ink); margin-bottom: 4px;
-  border-bottom: 1px dotted var(--rule);
-  padding-bottom: 2px;
-}
 .skill-item {
   font-size: .68rem; line-height: 2;
   color: var(--ink2);
@@ -373,8 +365,6 @@ body::after {
   color: rgba(0,0,0,.06); line-height: 1;
   position: absolute; top: -4px; right: 6px;
 }
-
-
 
 /* ══════════════════════════════════════
    SECTION HEADER
@@ -445,11 +435,6 @@ body::after {
   border:none; cursor:pointer; transition:background .2s;
 }
 .btn-news:hover { background:var(--red); color:var(--paper); }
-.btn-news.outline {
-  background:transparent; color:var(--ink);
-  border:1px solid var(--ink);
-}
-.btn-news.outline:hover { background:var(--ink); color:var(--paper); }
 
 /* ══════════════════════════════════════
    FOOTER
@@ -476,6 +461,41 @@ body::after {
 .reveal.on { opacity:1; transform:translateY(0); }
 
 /* ══════════════════════════════════════
+   SKILLS GRID
+══════════════════════════════════════ */
+.sk-head {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: .6rem;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+.sk-rule {
+  height: 1px;
+  background: var(--ink);
+  margin-bottom: 7px;
+  opacity: .35;
+}
+.sk-item {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: .72rem;
+  line-height: 1.9;
+  color: var(--ink2);
+  padding-left: 10px;
+  position: relative;
+}
+.sk-item::before {
+  content: '·';
+  position: absolute;
+  left: 0;
+  color: var(--ink);
+  font-size: 1em;
+  line-height: 1.9;
+}
+
+/* ══════════════════════════════════════
    RESPONSIVE
 ══════════════════════════════════════ */
 @media(max-width:900px) {
@@ -486,6 +506,8 @@ body::after {
   .col-pad, .col-pad-l, .col-pad-r { padding:0; }
   .wrap { padding:0 16px 20px; }
   .project-num { font-size:2.5rem; }
+  #skills .skills-grid { grid-template-columns: 1fr !important; }
+  #skills .skills-col { border-right: none !important; padding: 0 !important; margin-bottom: 16px; }
 }
 @media(max-width:600px) {
   .ticker { font-size:.5rem; }
@@ -502,22 +524,22 @@ body::after {
 <!-- ════════════════════════ MASTHEAD ════════════════════════ -->
 <header class="masthead">
   <div class="ticker">
-    <span>Portfolio 2026 · Data &amp; Business Analyst</span>
-    <span>★ Python · SQL · Power BI · Tableau · Machine Learning · Full-Stack ★</span>
-    <span>Bangalore, India</span>
+    <span>Portfolio 2026 · Marketing, SEO &amp; Data Analyst</span>
+    <span>★ SQL · Power BI · Excel · SEO Audits · Meta Ads · EspoCRM · Python · HTML5/CSS3 ★</span>
+    <span>Bengaluru, India</span>
   </div>
   <div class="mast-inner">
     <div class="mast-ornament">✦ &nbsp; ✦ &nbsp; ✦ &nbsp; ✦ &nbsp; ✦</div>
     <div class="mast-title">VIJAY KUMAR B S</div>
-    <div class="mast-tagline">"Transforming Complex Data Into Business Decisions" &nbsp;·&nbsp; Bangalore, India</div>
+    <div class="mast-tagline">"Turning Campaign Metrics, CRM Logs &amp; Raw Data Into Actionable Growth" &nbsp;·&nbsp; Bengaluru, India</div>
     <div class="rule-thick" style="margin:10px 0 3px;"></div>
     <div class="rule-thin" style="margin:0 0 8px;"></div>
     <div class="mast-meta">
-      <span>Bangalore, Karnataka, India</span>
+      <span>Bengaluru, Karnataka, India</span>
       <span style="font-family:'Times New Roman',Times,serif; font-style:italic; font-size:.78rem; text-transform:none; letter-spacing:0;">
-        Vijay Kumar B S &nbsp;·&nbsp; Data &amp; Business Analyst
+        Vijay Kumar B S &nbsp;·&nbsp; Marketing, SEO &amp; Data Analyst
       </span>
-      <span>Special Portfolio Edition · 2026</span>
+      <span>Special Edition · December 2026</span>
     </div>
     <div class="rule-thin" style="margin:4px 0;"></div>
     <div class="rule-thick" style="margin:0;"></div>
@@ -537,43 +559,42 @@ body::after {
 <!-- ════════════════════════ WRAP ════════════════════════ -->
 <div class="wrap">
 
-
   <!-- ══════════════════════════════════════
        HERO SECTION
   ══════════════════════════════════════ -->
   <section id="summary">
-    <div class="rule-double mb-3"></div>
+    <div class="rule-double" style="margin-bottom:12px;"></div>
 
     <div class="cols-2-1">
 
       <!-- MAIN HERO STORY -->
-      <div class="col-pad-l br pr-3 reveal" style="padding-right:18px;">
+      <div class="col-pad-l br reveal" style="padding-right:18px;">
         <div class="tag red">Front Page Feature</div>
         <h1 class="hed-xl" style="margin-bottom:6px;">
-          Data &amp; Business Analyst Transforming Complex Data Into Strategic Business Decisions
+          Marketing, SEO &amp; Data Analyst Turning Campaign &amp; CRM Data Into Measurable Growth
         </h1>
-        <p class="deck">Python · SQL · Power BI · Tableau · Data Visualization · ETL · Machine Learning · Full-Stack Web Development</p>
-        <div class="byline">By The Editorial Board &nbsp;·&nbsp; Bangalore Bureau &nbsp;·&nbsp; 2026</div>
+        <p class="deck">SQL &amp; Power BI · Microsoft Excel · Website SEO Audits · Meta Ads Analytics · EspoCRM &amp; Zoho CRM · Python &amp; BigQuery · HTML5 &amp; CSS3</p>
+        <div class="byline">By The Editorial Board &nbsp;·&nbsp; Bengaluru Bureau &nbsp;·&nbsp; December 2026</div>
 
-        <!-- Big ornamental quote rule -->
+        <!-- Quote rule -->
         <div style="border-left:4px solid var(--red); padding-left:12px; margin-bottom:12px;">
           <div style="font-family:'Times New Roman',Times,serif; font-size:clamp(1rem,1.6vw,1.25rem); font-weight:700; color:var(--ink); line-height:1.3;">
-            "Results-driven. Insight-focused. From raw data to real decisions."
+            "Data-driven marketing meets technical precision — from HTML audits and CRM validation to SQL and Power BI reporting."
           </div>
         </div>
 
         <div class="body dropcap">
-          <p>In a landscape where organisations accumulate vast oceans of data yet frequently struggle to extract meaningful intelligence, <strong>Vijay Kumar B S</strong> stands as a rare professional who bridges the critical gap between raw numbers and boardroom strategy. A results-driven Data &amp; Business Analyst based in Bangalore, India, Vijay brings hands-on mastery of the complete analytical lifecycle — from ingestion and wrangling through modelling and insight delivery.</p>
-          <p>His technical arsenal spans Python (Pandas, NumPy, Scikit-learn), SQL across MySQL and PostgreSQL, Power BI with advanced DAX measures, Tableau interactive dashboards, R Programming, and full-stack web development via Next.js and Node.js. This rare combination of data science depth and engineering breadth enables Vijay to architect solutions that are not merely analytically sound but operationally deployable.</p>
-          <p>Proven across five major projects encompassing geo-spatial market analytics, machine learning classification, business intelligence reporting, full-stack platform engineering, and cybersecurity intelligence — Vijay Kumar B S represents a modern data professional built for the demands of evidence-based enterprise.</p>
+          <p>In an era where digital marketing and business operations generate constant streams of campaign, website, and customer data, <strong>Vijay Kumar B S</strong> bridges the gap between technical execution and analytical decision-making. An MCA graduate (8.47 CGPA) based in Bengaluru, India, Vijay combines hands-on Business Analyst and Web Development internship experience across website SEO audits, Meta Ads performance tracking, CRM data cleaning, and SQL/Power BI reporting.</p>
+          <p>His analytical stack spans SQL (PostgreSQL, MySQL, Google BigQuery), Power BI with interactive DAX dashboards, advanced Microsoft Excel, Python (Pandas, NumPy, Scikit-learn), and CRM platforms including EspoCRM and Zoho CRM. On the web and marketing side, Vijay brings practical proficiency in HTML5, CSS3, basic JavaScript, on-page SEO auditing, and social media reach and KPI evaluation across Meta and YouTube.</p>
+          <p>Proven across enterprise CRM datasets covering 50+ SMEs, multi-thousand-record customer retention and sales analytics models, and full-stack web optimization initiatives — Vijay Kumar B S is equipped to drive clarity, lead quality, and reporting automation for modern marketing and data teams.</p>
         </div>
 
         <!-- STAT ROW -->
         <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-top:14px;">
-          <div class="stat-box"><div class="stat-num">80K+</div><div class="stat-lbl">Listings Analysed</div></div>
-          <div class="stat-box"><div class="stat-num">50K+</div><div class="stat-lbl">Sales Records</div></div>
-          <div class="stat-box"><div class="stat-num">40%</div><div class="stat-lbl">Effort Reduced</div></div>
-          <div class="stat-box"><div class="stat-num">8.4</div><div class="stat-lbl">MCA CGPA</div></div>
+          <div class="stat-box"><div class="stat-num">50+</div><div class="stat-lbl">SME CRM Datasets</div></div>
+          <div class="stat-box"><div class="stat-num">50K+</div><div class="stat-lbl">Records Analysed</div></div>
+          <div class="stat-box"><div class="stat-num">40%</div><div class="stat-lbl">Reporting Saved</div></div>
+          <div class="stat-box"><div class="stat-num">8.47</div><div class="stat-lbl">MCA CGPA</div></div>
         </div>
       </div>
 
@@ -581,52 +602,43 @@ body::after {
       <div class="col-pad-r reveal" style="padding-left:18px;">
         <div class="tag" style="margin-bottom:8px;">At a Glance</div>
 
-        <div class="box mb-3">
+        <div class="box" style="margin-bottom:12px;">
           <div class="box-title">Core Expertise</div>
-          <div class="skill-item">End-to-End Data Wrangling</div>
-          <div class="skill-item">Exploratory Data Analysis</div>
-          <div class="skill-item">Statistical Modelling</div>
+          <div class="skill-item">Website SEO Audits &amp; Tracking</div>
+          <div class="skill-item">Meta Ads &amp; Social Reach KPIs</div>
+          <div class="skill-item">EspoCRM &amp; Zoho CRM Cleaning</div>
+          <div class="skill-item">SQL &amp; Google BigQuery Reporting</div>
           <div class="skill-item">Power BI Dashboards (DAX)</div>
-          <div class="skill-item">Tableau Visualisation</div>
-          <div class="skill-item">ETL Pipelines</div>
-          <div class="skill-item">REST API Design</div>
-          <div class="skill-item">Machine Learning</div>
-          <div class="skill-item">Full-Stack Development</div>
+          <div class="skill-item">Excel Lead &amp; Campaign Tracking</div>
+          <div class="skill-item">HTML5, CSS3 &amp; Web Structure</div>
+          <div class="skill-item">Python Data Validation &amp; EDA</div>
+          <div class="skill-item">Automated Security &amp; BI Pipelines</div>
         </div>
 
-        <div class="pullquote" style="font-size:.82rem; padding:8px 10px; margin:0 0 14px;">
-          "Numbers are just voices waiting to be heard — I translate them into strategy."
-        </div>
-
-        <div class="box mb-3">
-          <div class="box-title">Soft Skills</div>
-          <div class="skill-item">Data Storytelling</div>
-          <div class="skill-item">Requirements Gathering</div>
-          <div class="skill-item">Report Automation</div>
-          <div class="skill-item">Stakeholder Communication</div>
-          <div class="skill-item">Agile Methodology</div>
+        <div class="pullquote" style="font-size:.82rem; padding:8px 10px; margin:0 0 12px;">
+          "Clean CRM records, sharp SEO audits, and clear dashboards turn ad spend into predictable pipeline."
         </div>
 
         <div class="box">
           <div class="box-title">Contact Desk</div>
           <div class="contact-item">
             <strong>Electronic Mail</strong>
-            <a href="mailto:vijayappugowda@gmail.com">vijayappugowda@gmail.com</a>
+            <a href="mailto:vijaykumarbs200227@gmail.com">vijaykumarbs200227@gmail.com</a>
           </div>
           <div class="contact-item">
-            <strong>Telephone</strong>
-            <span>+91 9513057757</span>
+            <strong>Telephone / WhatsApp</strong>
+            <span>+91 95130 57757</span>
           </div>
           <div class="contact-item">
             <strong>LinkedIn</strong>
-            <a href="https://linkedin.com/in/vijay-kumar-b-s" target="_blank">vijay-kumar-b-s</a>
+            <a href="https://linkedin.com/in/vijay-kumar-b-s" target="_blank">linkedin.com/in/vijay-kumar-b-s</a>
           </div>
           <div class="contact-item">
             <strong>GitHub</strong>
-            <a href="https://github.com/vijaykumar-bs" target="_blank">vijaykumar-bs</a>
+            <a href="https://github.com/vijaykumar-bs" target="_blank">github.com/vijaykumar-bs</a>
           </div>
           <div style="text-align:center; margin-top:12px;">
-            <a href="mailto:vijayappugowda@gmail.com" class="btn-news" style="font-size:.55rem;">✦ Hire Me ✦</a>
+            <a href="mailto:vijaykumarbs200227@gmail.com" class="btn-news" style="font-size:.55rem;">✦ Get In Touch ✦</a>
           </div>
         </div>
       </div>
@@ -639,53 +651,51 @@ body::after {
   ══════════════════════════════════════ -->
   <div class="fold" style="margin:20px 0;"></div>
   <section id="experience">
-    <div class="sec-head mb-2"><h2>✦ Professional Experience Chronicle ✦</h2></div>
-    <div class="rule-thick mb-3"></div>
+    <div class="sec-head" style="margin-bottom:8px;"><h2>✦ Professional Experience Chronicle ✦</h2></div>
+    <div class="rule-thick" style="margin-bottom:14px;"></div>
 
     <div class="cols-2 reveal">
 
       <!-- JOB 1 -->
       <div class="br col-pad-l" style="padding-right:18px;">
-        <div class="tag red mb-2">Current Position</div>
+        <div class="tag red" style="margin-bottom:6px;">Marketing, CRM &amp; Data Analytics</div>
         <div class="tl-item">
-          <div class="tl-date">2026 — Present</div>
-          <div class="tl-title">Business &amp; Data Analyst</div>
-          <div class="tl-org">IGEN — India Global Expo News · Bangalore, India</div>
+          <div class="tl-date">Apr 2026 — Oct 2026</div>
+          <div class="tl-title">Business Analyst (Marketing &amp; CRM)</div>
+          <div class="tl-org">IGEN — India Global Expo News · Bengaluru, India</div>
           <div class="body">
-            <p>As Business &amp; Data Analyst at IGEN, Vijay architects and delivers end-to-end Power BI dashboards and Excel reports that give leadership a real-time window into KPIs spanning sales, operations, and audience engagement — measurably compressing decision turnaround cycles.</p>
-            <p>Performing deep-dive EDA on large, multi-source datasets with Python (Pandas, NumPy), he surfaces revenue trends, seasonal demand patterns, and operational inefficiencies that translate directly into business improvements. His automated SQL and Python reporting workflows have reduced manual data preparation effort by approximately <strong>40%</strong>, while simultaneously elevating accuracy and consistency.</p>
-            <p>Partnering with cross-functional stakeholders to gather requirements, validate insights, and narrate findings through structured data storytelling, Vijay ensures that evidence — not assumption — underpins every strategic decision made at the leadership table.</p>
+            <p>Completed a 6-month Business &amp; Data Analyst internship analyzing Meta Ads performance, SEO keyword trends, and multi-industry campaign metrics across 50+ SME accounts. Maintained structured EspoCRM lead logs to verify contacts, remove duplicates, and track conversion stages.</p>
+            <p>Built automated Excel trackers, Power BI dashboards, and PowerPoint performance decks summarizing campaign ROI, CTR, and Cost Per Lead (CPL) insights — reducing manual reporting preparation effort by approximately <strong>40%</strong> while improving stakeholder visibility.</p>
+            <p>Coordinated ongoing SEO tracking, content research, and CRM data hygiene updates with cross-functional teams to improve campaign efficiency and lead follow-up turnaround.</p>
           </div>
         </div>
 
         <div class="rule-double" style="margin:14px 0;"></div>
         <div class="pullquote" style="font-size:.8rem; padding:8px 12px;">
-          "Reduced manual reporting effort by ~40% through automated SQL &amp; Python workflows"
+          "Reduced manual reporting effort by ~40% across 50+ SME datasets using SQL, Excel &amp; Power BI"
         </div>
 
-        <!-- Responsibilities tags -->
         <div style="margin-top:10px;">
-          <div style="font-size:.55rem; letter-spacing:.16em; border-bottom:1px solid var(--rule); padding-bottom:3px; margin-bottom:8px; text-transform:uppercase; font-weight:700; color:var(--ink); font-family:'Times New Roman',Times,serif;">Key Responsibilities</div>
-          <span class="pill">Power BI Dashboards</span>
-          <span class="pill">Excel Reports</span>
-          <span class="pill">EDA — Python</span>
-          <span class="pill">SQL Automation</span>
-          <span class="pill">KPI Monitoring</span>
-          <span class="pill">Data Storytelling</span>
-          <span class="pill">Stakeholder Management</span>
+          <div style="font-size:.55rem; letter-spacing:.16em; border-bottom:1px solid var(--rule); padding-bottom:3px; margin-bottom:8px; text-transform:uppercase; font-weight:700; color:var(--ink);">Key Responsibilities</div>
+          <span class="pill">Meta Ads Reporting</span>
+          <span class="pill">SEO Keyword Tracking</span>
+          <span class="pill">EspoCRM Validation</span>
+          <span class="pill">Power BI &amp; Excel</span>
+          <span class="pill">SQL Reconciliation</span>
+          <span class="pill">Lead &amp; KPI Analysis</span>
         </div>
       </div>
 
       <!-- JOB 2 -->
       <div class="col-pad-r" style="padding-left:18px;">
-        <div class="tag mb-2">Previous Role</div>
+        <div class="tag" style="margin-bottom:6px;">Web Design &amp; Development</div>
         <div class="tl-item">
-          <div class="tl-date">Feb 2026 — May 2026</div>
-          <div class="tl-title">Web Developer (Data-Integrated Platform)</div>
-          <div class="tl-org">S-VYASA University · Bangalore, India</div>
+          <div class="tl-date">Feb 2026 — Apr 2026</div>
+          <div class="tl-title">Web Developer Intern</div>
+          <div class="tl-org">S-VYASA Deemed to be University · Bengaluru, India</div>
           <div class="body">
-            <p>At S-VYASA, Vijay engineered a comprehensive data-integrated university web platform, connecting PostgreSQL databases to Next.js frontend interfaces to enable real-time display of academic and administrative information across all departments.</p>
-            <p>He architected normalised SQL schemas and RESTful API endpoints for efficient querying of course, faculty, and student records — ensuring data integrity, fast retrieval, and the departmental scalability required by a growing institution. Node.js REST APIs were developed, tested, and documented to guarantee seamless frontend-backend communication and long-term platform reliability.</p>
+            <p>Completed a 3-month Web Developer internship focused on institutional web portal redesign and front-end optimization. Refactored website HTML5, CSS3, and DOM structure to improve page load performance, semantic hierarchy, and user navigation flow.</p>
+            <p>Developed interactive JavaScript components, responsive web templates, and UI wireframes (hand-drawn and Figma) for departmental portal updates, while testing cross-browser compatibility across desktop and mobile devices.</p>
           </div>
         </div>
 
@@ -693,19 +703,17 @@ body::after {
 
         <div class="box">
           <div class="box-title">Technical Contributions</div>
-          <div class="skill-item">PostgreSQL schema design &amp; normalisation</div>
-          <div class="skill-item">REST API architecture (Node.js)</div>
-          <div class="skill-item">Next.js frontend integration</div>
-          <div class="skill-item">Role-based access control</div>
-          <div class="skill-item">API testing &amp; documentation</div>
-          <div class="skill-item">Real-time data display pipelines</div>
+          <div class="skill-item">HTML5, CSS3 &amp; semantic DOM refactoring</div>
+          <div class="skill-item">JavaScript components &amp; responsive layouts</div>
+          <div class="skill-item">UI wireframing (Figma &amp; hand-drawn prototypes)</div>
+          <div class="skill-item">Cross-browser &amp; mobile responsiveness testing</div>
+          <div class="skill-item">Landing page structure &amp; load speed optimization</div>
         </div>
 
-        <!-- Decorative ornament block -->
-        <div style="margin-top:18px; border:1px solid var(--rule); padding:14px; text-align:center; background:var(--paper3);">
+        <div style="margin-top:16px; border:1px solid var(--rule); padding:14px; text-align:center; background:var(--paper3);">
           <div style="font-family:'Times New Roman',Times,serif; font-size:1.8rem; color:var(--ink); opacity:.25; line-height:1; margin-bottom:6px;">VK</div>
           <div style="font-family:'Times New Roman',Times,serif; font-style:italic; font-size:.78rem; color:var(--ink3); line-height:1.5;">
-            Two roles. One mission.<br>Turn data into decisions that move organisations forward.
+            Technical web fluency + analytical rigor.<br>Built for modern SEO, CRM, and data-driven teams.
           </div>
         </div>
       </div>
@@ -718,112 +726,106 @@ body::after {
   ══════════════════════════════════════ -->
   <div class="fold" style="margin:20px 0;"></div>
   <section id="projects">
-    <div class="sec-head mb-2"><h2>✦ Project Dispatches — Key Works ✦</h2></div>
-    <div class="rule-thick mb-3"></div>
+    <div class="sec-head" style="margin-bottom:8px;"><h2>✦ Project Dispatches — Key Works ✦</h2></div>
+    <div class="rule-thick" style="margin-bottom:14px;"></div>
 
-    <!-- PROJECT ROW 1: Airbnb + University (2-col) -->
-    <div class="cols-2 mb-3 reveal">
+    <!-- PROJECT ROW 1: Customer Churn + Sales BI (2-col) -->
+    <div class="cols-2 reveal" style="margin-bottom:14px;">
 
       <!-- P1 -->
       <div class="br col-pad-l project-card" style="padding-right:18px; padding-bottom:14px;">
         <div class="project-num">01</div>
-        <div class="tag red mb-1">Data Analytics · Geo-Spatial</div>
-        <h2 class="hed-lg">Airbnb Listings Analysis Dashboard — 80,000+ Properties Mapped</h2>
-        <p class="deck">Multi-view Tableau dashboard correlating review frequency, occupancy, and seasonal pricing trends across a 80,000+ listing dataset</p>
-        <div class="byline">Tableau · Kaggle Dataset · Geo-Spatial Visualization · 2026</div>
+        <div class="tag red" style="margin-bottom:4px;">CRM &amp; Retention Analytics · BigQuery</div>
+        <h2 class="hed-lg">Customer Churn Prediction &amp; Retention Dashboard — 7,000+ Records</h2>
+        <p class="deck">SQL, Google BigQuery, Python &amp; Power BI retention model identifying churn drivers across 7,000+ customer profiles</p>
+        <div class="byline">SQL · Google BigQuery · Python · Power BI · 2026</div>
         <div class="body">
-          <p>Built a multi-view interactive Tableau dashboard on 80,000+ Airbnb listings, performing cross-dataset joins across Listings, Calendar, and Reviews tables to correlate review frequency, occupancy rates, and seasonal pricing trends.</p>
-          <p>Created geo-spatial zip-code-level maps visualising average price, revenue concentration, and listing density — enabling data-backed competitive pricing and investment decisions for hosts and market analysts. Published on Tableau Public, translating raw marketplace data into business-ready visual intelligence for non-technical stakeholders.</p>
+          <p>Queried and cleaned over 7,000 customer subscription and engagement records using SQL and Google BigQuery to isolate high-risk churn segments, tenure drop-offs, and service usage patterns.</p>
+          <p>Trained a predictive churn classification model in Python and built an interactive Power BI retention dashboard highlighting key churn drivers — enabling targeted customer retention interventions.</p>
         </div>
         <div class="rule-thin" style="margin:10px 0;"></div>
         <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:6px;">
-          <div class="stat-box"><div class="stat-num" style="font-size:1.2rem;">80K+</div><div class="stat-lbl">Listings</div></div>
-          <div class="stat-box"><div class="stat-num" style="font-size:1.2rem;">3</div><div class="stat-lbl">Joined Tables</div></div>
-          <div class="stat-box"><div class="stat-num" style="font-size:1.2rem;">Live</div><div class="stat-lbl">Tableau Public</div></div>
+          <div class="stat-box"><div class="stat-num" style="font-size:1.2rem;">7K+</div><div class="stat-lbl">Customer Rows</div></div>
+          <div class="stat-box"><div class="stat-num" style="font-size:1.2rem;">SQL</div><div class="stat-lbl">BigQuery Pipeline</div></div>
+          <div class="stat-box"><div class="stat-num" style="font-size:1.2rem;">BI</div><div class="stat-lbl">Retention KPI</div></div>
         </div>
         <div style="margin-top:10px;">
-          <span class="pill">Tableau</span><span class="pill">Geo-Spatial Maps</span><span class="pill">Cross-Dataset Joins</span><span class="pill">Seasonal Trends</span><span class="pill">Pricing Analytics</span>
+          <span class="pill">Google BigQuery</span><span class="pill">SQL</span><span class="pill">Power BI</span><span class="pill">Python</span><span class="pill">Retention Analytics</span>
         </div>
       </div>
 
       <!-- P2 -->
       <div class="col-pad-r project-card" style="padding-left:18px; padding-bottom:14px;">
         <div class="project-num">02</div>
-        <div class="tag mb-1">Full-Stack · Admin Platform</div>
-        <h2 class="hed-lg">University Website Admin Dashboard — Full-Stack Academic Management</h2>
-        <p class="deck">Next.js + Node.js + SQL platform managing applications, courses, faculty, blogs and real-time content with secure role-based access</p>
-        <div class="byline">Next.js · Node.js · SQL · REST API · Responsive UI · 2026</div>
+        <div class="tag" style="margin-bottom:4px;">Data Analytics · Geo-Spatial</div>
+        <h2 class="hed-lg">Airbnb Listings Analysis Dashboard — 80,000+ Properties Mapped</h2>
+        <p class="deck">Multi-view Tableau dashboard correlating review frequency, occupancy, and seasonal pricing trends across 80,000+ listings</p>
+        <div class="byline">Tableau · Cross-Dataset Joins · Geo-Spatial Visualization · 2026</div>
         <div class="body">
-          <p>Built a full-stack admin dashboard with a Next.js frontend and Node.js backend to manage applications, courses, faculty, student enquiries, blogs, and reviews — secured by role-based access control and authentication.</p>
-          <p>Designed a normalised SQL relational database with optimised table relationships for users, applications, content, and courses — ensuring referential integrity, query efficiency, and scalability. Developed RESTful CRUD APIs and delivered a fully responsive admin panel enabling non-technical staff to manage live website content, approve records, and track enquiries in real time.</p>
+          <p>Built a multi-view interactive Tableau dashboard on 80,000+ Airbnb listings, performing cross-dataset joins across Listings, Calendar, and Reviews tables to correlate review frequency, occupancy rates, and seasonal pricing trends.</p>
+          <p>Created geo-spatial zip-code-level maps visualising average price, revenue concentration, and listing density — translating raw marketplace data into clear visual intelligence for pricing strategy.</p>
         </div>
         <div class="rule-thin" style="margin:10px 0;"></div>
-        <div class="box" style="margin-top:4px;">
-          <div class="box-title">Modules Delivered</div>
-          <div style="display:grid; grid-template-columns:1fr 1fr; gap:4px 14px;">
-            <div class="skill-item">Applications Management</div>
-            <div class="skill-item">Course Catalogue</div>
-            <div class="skill-item">Faculty Directory</div>
-            <div class="skill-item">Blog Publishing</div>
-            <div class="skill-item">Student Enquiries</div>
-            <div class="skill-item">Secure Auth &amp; RBAC</div>
-          </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:6px;">
+          <div class="stat-box"><div class="stat-num" style="font-size:1.2rem;">80K+</div><div class="stat-lbl">Listings</div></div>
+          <div class="stat-box"><div class="stat-num" style="font-size:1.2rem;">3</div><div class="stat-lbl">Joined Tables</div></div>
+          <div class="stat-box"><div class="stat-num" style="font-size:1.2rem;">Maps</div><div class="stat-lbl">Geo-Spatial</div></div>
         </div>
-        <div style="margin-top:8px;">
-          <span class="pill">Next.js</span><span class="pill">Node.js</span><span class="pill">SQL</span><span class="pill">REST API</span><span class="pill">RBAC</span>
+        <div style="margin-top:10px;">
+          <span class="pill">Tableau</span><span class="pill">Geo-Spatial Maps</span><span class="pill">SQL Joins</span><span class="pill">Seasonal Trends</span><span class="pill">Pricing Analytics</span>
         </div>
       </div>
 
     </div>
 
-    <div class="rule-thick mb-3"></div>
+    <div class="rule-thick" style="margin-bottom:14px;"></div>
 
-    <!-- PROJECT ROW 2: Sales + Attrition + Vulnerability (3-col) -->
+    <!-- PROJECT ROW 2: Sales BI + Web SQL Injection + Institutional Portal (3-col) -->
     <div class="cols-3 reveal">
 
       <!-- P3 -->
       <div class="br col-pad-l project-card" style="padding-right:18px; padding-bottom:14px;">
         <div class="project-num" style="font-size:3rem;">03</div>
-        <div class="tag red mb-1">BI · Power BI</div>
+        <div class="tag red" style="margin-bottom:4px;">BI · Power BI</div>
         <h2 class="hed-md">Sales Data Analytics Dashboard — 50,000+ Records Into Revenue Intelligence</h2>
         <p class="deck">Python · SQL · Power BI · DAX · Forecasting · 2026</p>
-        <div class="byline">Python · SQL · Power BI · Pandas · NumPy</div>
+        <div class="byline">Python · SQL · Power BI · Pandas · Excel</div>
         <div class="body">
-          <p>Cleaned and transformed 50,000+ sales records — resolved nulls, removed outliers, engineered date-time and category features — then applied statistical analysis to surface seasonal trends, top products, and underperforming regions.</p>
-          <p>Built an interactive Power BI dashboard with DAX measures, drill-through filters, and time-series charts, empowering stakeholders to self-serve real-time revenue monitoring and data-driven forecasting.</p>
+          <p>Cleaned and transformed 50,000+ sales records — resolved nulls, removed outliers, and engineered date-time features to surface seasonal trends, top products, and regional performance.</p>
+          <p>Built an interactive Power BI dashboard with DAX measures, drill-through filters, and time-series charts for real-time revenue monitoring.</p>
         </div>
         <div class="rule-thin" style="margin:8px 0;"></div>
-        <span class="pill">Power BI</span><span class="pill">DAX</span><span class="pill">Python</span><span class="pill">SQL</span><span class="pill">Time-Series</span>
+        <span class="pill">Power BI</span><span class="pill">DAX</span><span class="pill">Python</span><span class="pill">SQL</span><span class="pill">Excel</span>
       </div>
 
       <!-- P4 -->
       <div class="br col-pad project-card" style="padding-bottom:14px;">
         <div class="project-num" style="font-size:3rem;">04</div>
-        <div class="tag mb-1">Machine Learning · HR Analytics</div>
-        <h2 class="hed-md">Employee Attrition Prediction — ML Model Guides HR Retention Strategy</h2>
-        <p class="deck">Python · Scikit-learn · Pandas · MySQL · 2024</p>
-        <div class="byline">Python · Scikit-learn · Logistic Regression · Random Forest</div>
+        <div class="tag" style="margin-bottom:4px;">Cybersecurity · Machine Learning</div>
+        <h2 class="hed-md">Dashboard for Web SQL Injection Detection — ML Security Analytics</h2>
+        <p class="deck">Python · OWASP ZAP · Machine Learning · 2026</p>
+        <div class="byline">Python · OWASP ZAP API · Classification</div>
         <div class="body">
-          <p>Engineered features from a 1,470-record HR dataset (label encoding, normalisation, KNN imputation); trained and compared Logistic Regression and Random Forest classifiers using cross-validation, achieving strong accuracy and F1-score.</p>
-          <p>Identified the top 10 attrition-driving features via feature importance analysis, stored risk scores in MySQL, and produced an executive summary report guiding HR retention strategy and workforce planning decisions.</p>
+          <p>Built an automated vulnerability detection dashboard integrating Python, OWASP ZAP, and Machine Learning classifiers to identify and categorize SQL injection anomalies across web endpoints.</p>
+          <p>Reduced manual security triage time by transforming raw scan logs into structured severity reports and actionable remediation summaries.</p>
         </div>
         <div class="rule-thin" style="margin:8px 0;"></div>
-        <span class="pill">Scikit-learn</span><span class="pill">Feature Engineering</span><span class="pill">MySQL</span><span class="pill">Classification</span>
+        <span class="pill">Python</span><span class="pill">OWASP ZAP</span><span class="pill">Machine Learning</span><span class="pill">Web Security</span>
       </div>
 
       <!-- P5 -->
       <div class="col-pad-r project-card" style="padding-left:18px; padding-bottom:14px;">
         <div class="project-num" style="font-size:3rem;">05</div>
-        <div class="tag mb-1">Cybersecurity · OWASP</div>
-        <h2 class="hed-md">Web Vulnerability Analytics Dashboard — Automated Security Intelligence</h2>
-        <p class="deck">Python · OWASP ZAP API · JSON · HTML Reporting · 2026</p>
-        <div class="byline">Python · OWASP ZAP API · Automated Pipeline</div>
+        <div class="tag" style="margin-bottom:4px;">Web Design &amp; Front-End</div>
+        <h2 class="hed-md">Institutional Web Portal Redesign — Responsive UI &amp; DOM Optimization</h2>
+        <p class="deck">HTML5 · CSS3 · JavaScript · Figma Wireframes · 2026</p>
+        <div class="byline">HTML5 · CSS3 · JavaScript · UI Wireframing</div>
         <div class="body">
-          <p>Engineered an automated pipeline integrating with the OWASP ZAP API to collect, parse, and classify vulnerability findings by severity — High / Medium / Low / Informational — generating structured JSON and HTML reports.</p>
-          <p>The system materially reduced manual remediation triage time for security teams, transforming raw vulnerability scan output into structured, actionable security intelligence with zero manual intervention required post-trigger.</p>
+          <p>Redesigned institutional web pages from hand-drawn and Figma wireframes into responsive HTML5, CSS3, and JavaScript templates, improving page structure and mobile usability.</p>
+          <p>Standardized semantic tags, navigation flow, and cross-browser rendering across desktop and mobile viewports.</p>
         </div>
         <div class="rule-thin" style="margin:8px 0;"></div>
-        <span class="pill">OWASP ZAP</span><span class="pill">Python</span><span class="pill">JSON</span><span class="pill">Severity Classification</span>
+        <span class="pill">HTML5</span><span class="pill">CSS3</span><span class="pill">JavaScript</span><span class="pill">Figma</span><span class="pill">Responsive UI</span>
       </div>
 
     </div>
@@ -835,128 +837,72 @@ body::after {
   ══════════════════════════════════════ -->
   <div class="fold" style="margin:20px 0;"></div>
   <section id="skills">
-    <div class="sec-head mb-2"><h2>✦ Technical Skills Register ✦</h2></div>
-    <div class="rule-thick mb-3"></div>
+    <div class="sec-head" style="margin-bottom:8px;"><h2>✦ Technical Skills Register ✦</h2></div>
+    <div class="rule-thick" style="margin-bottom:14px;"></div>
 
-    <!-- 3-column skills grid, black & white, perfectly aligned -->
-    <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:0;" class="reveal">
+    <div class="skills-grid reveal" style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:0;">
 
       <!-- COL 1 -->
-      <div style="border-right:1px solid var(--rule); padding-right:22px;">
-
+      <div class="skills-col" style="border-right:1px solid var(--rule); padding-right:22px;">
         <div style="margin-bottom:18px;">
-          <div class="sk-head">Languages &amp; Query</div>
+          <div class="sk-head">Data &amp; Querying</div>
           <div class="sk-rule"></div>
+          <div class="sk-item">SQL — PostgreSQL, MySQL, Google BigQuery</div>
+          <div class="sk-item">Microsoft Excel — Pivot Tables, VLOOKUP, Dashboards</div>
           <div class="sk-item">Python — Pandas, NumPy, Scikit-learn</div>
-          <div class="sk-item">SQL — MySQL, PostgreSQL</div>
-          <div class="sk-item">R Programming</div>
+          <div class="sk-item">Data Validation &amp; Reconciliation</div>
         </div>
 
         <div>
-          <div class="sk-head">Data Engineering</div>
+          <div class="sk-head">BI &amp; Reporting</div>
           <div class="sk-rule"></div>
-          <div class="sk-item">ETL Pipeline Design</div>
-          <div class="sk-item">Data Cleaning &amp; Wrangling</div>
-          <div class="sk-item">REST API Integration</div>
-          <div class="sk-item">Data Schema Design</div>
+          <div class="sk-item">Power BI — DAX, Drill-through, KPI Dashboards</div>
+          <div class="sk-item">Tableau — Interactive Visuals &amp; Geo-Maps</div>
+          <div class="sk-item">PowerPoint Executive Reporting</div>
         </div>
-
       </div>
 
       <!-- COL 2 -->
-      <div style="border-right:1px solid var(--rule); padding:0 22px;">
-
+      <div class="skills-col" style="border-right:1px solid var(--rule); padding:0 22px;">
         <div style="margin-bottom:18px;">
-          <div class="sk-head">BI &amp; Visualisation</div>
+          <div class="sk-head">Marketing &amp; SEO Analytics</div>
           <div class="sk-rule"></div>
-          <div class="sk-item">Power BI — DAX, Drill-through, Dynamic KPIs</div>
-          <div class="sk-item">Tableau — Dashboards, Maps, Trend Analysis</div>
-          <div class="sk-item">Excel — Pivot Tables, VLOOKUP, Charts</div>
+          <div class="sk-item">Website SEO Audits (On-Page, Meta Tags, Structure)</div>
+          <div class="sk-item">Meta Ads &amp; Google Ads Performance Reporting</div>
+          <div class="sk-item">Reach, CTR, CPL &amp; KPI Analysis</div>
+          <div class="sk-item">AI Content &amp; Keyword Research</div>
         </div>
 
         <div>
-          <div class="sk-head">Data Analysis</div>
+          <div class="sk-head">CRM &amp; Lead Operations</div>
           <div class="sk-rule"></div>
-          <div class="sk-item">Exploratory Data Analysis (EDA)</div>
-          <div class="sk-item">Statistical Analysis &amp; Hypothesis Testing</div>
-          <div class="sk-item">Predictive Modelling</div>
-          <div class="sk-item">Feature Engineering</div>
+          <div class="sk-item">EspoCRM &amp; Zoho CRM Administration</div>
+          <div class="sk-item">CRM Data Cleaning &amp; Deduplication</div>
+          <div class="sk-item">Lead Funnel &amp; Conversion Tracking</div>
         </div>
-
       </div>
 
       <!-- COL 3 -->
-      <div style="padding-left:22px;">
-
+      <div class="skills-col" style="padding-left:22px;">
         <div style="margin-bottom:18px;">
-          <div class="sk-head">Web &amp; Dev Tools</div>
+          <div class="sk-head">Web &amp; Front-End Basics</div>
           <div class="sk-rule"></div>
-          <div class="sk-item">Next.js &amp; Node.js</div>
-          <div class="sk-item">Git &amp; GitHub</div>
-          <div class="sk-item">Jupyter Notebook</div>
-          <div class="sk-item">VS Code</div>
-          <div class="sk-item">Figma</div>
-          <div class="sk-item">Agile Methodology</div>
+          <div class="sk-item">HTML5 &amp; Semantic DOM Structure</div>
+          <div class="sk-item">CSS3 &amp; Responsive Layouts</div>
+          <div class="sk-item">Basic JavaScript &amp; Event Tracking</div>
+          <div class="sk-item">Figma Wireframing &amp; Git/GitHub</div>
         </div>
 
         <div>
-          <div class="sk-head">Soft Skills</div>
+          <div class="sk-head">Professional Strengths</div>
           <div class="sk-rule"></div>
-          <div class="sk-item">Data Storytelling</div>
-          <div class="sk-item">Requirements Gathering</div>
-          <div class="sk-item">Report Automation</div>
-          <div class="sk-item">Stakeholder Communication</div>
+          <div class="sk-item">Data Storytelling &amp; Stakeholder Decks</div>
+          <div class="sk-item">Workflow &amp; Report Automation</div>
+          <div class="sk-item">Cross-Functional Coordination</div>
         </div>
-
       </div>
 
     </div>
-
-    <style>
-      .sk-head {
-        font-family: 'Times New Roman', Times, serif;
-        font-size: .6rem;
-        font-weight: 700;
-        letter-spacing: .18em;
-        text-transform: uppercase;
-        color: var(--ink);
-        margin-bottom: 4px;
-      }
-      .sk-rule {
-        height: 1px;
-        background: var(--ink);
-        margin-bottom: 7px;
-        opacity: .35;
-      }
-      .sk-item {
-        font-family: 'Times New Roman', Times, serif;
-        font-size: .72rem;
-        line-height: 1.9;
-        color: var(--ink2);
-        padding-left: 10px;
-        position: relative;
-      }
-      .sk-item::before {
-        content: '·';
-        position: absolute;
-        left: 0;
-        color: var(--ink);
-        font-size: 1em;
-        line-height: 1.9;
-      }
-      @media(max-width:900px){
-        #skills > div[style*="grid-template-columns:1fr 1fr 1fr"] {
-          grid-template-columns: 1fr !important;
-        }
-        #skills [style*="border-right"],
-        #skills [style*="padding-left:22px"] {
-          border-right: none !important;
-          padding: 0 !important;
-          margin-bottom: 16px;
-        }
-      }
-    </style>
-
   </section>
 
   <!-- ══════════════════════════════════════
@@ -964,42 +910,40 @@ body::after {
   ══════════════════════════════════════ -->
   <div class="fold" style="margin:20px 0;"></div>
   <section id="education">
-    <div class="sec-head mb-2"><h2>✦ Academic Record ✦</h2></div>
-    <div class="rule-thick mb-3"></div>
+    <div class="sec-head" style="margin-bottom:8px;"><h2>✦ Academic Record ✦</h2></div>
+    <div class="rule-thick" style="margin-bottom:14px;"></div>
 
     <div class="cols-2 reveal">
 
       <div class="br col-pad-l" style="padding-right:18px; padding-bottom:14px;">
-        <div class="tag red mb-2">Postgraduate</div>
+        <div class="tag red" style="margin-bottom:6px;">Postgraduate</div>
         <div class="tl-item">
-          <div class="tl-date">2024 — 2026</div>
+          <div class="tl-date">2024 — Oct 2026</div>
           <div class="tl-title">Master of Computer Applications (MCA)</div>
-          <div class="tl-org">S-VYASA Deemed-to-be University, Bangalore, India</div>
+          <div class="tl-org">S-VYASA Deemed to be University, Bengaluru, India</div>
           <div class="body">
-            <p>Specialising in Data Science, Machine Learning, Business Intelligence, and Full-Stack Web Development. Thesis research focused on predictive analytics applied to organisational behaviour datasets.</p>
-            <p>Advanced coursework encompassed statistical modelling, big data pipelines, deep learning fundamentals, and agile software engineering — equipping Vijay with the dual analytical-technical profile demanded by modern data roles.</p>
+            <p>Specialized in Artificial Intelligence, Machine Learning, and Data Science. Applied statistical modeling, SQL data warehousing, and web application engineering across academic and industry internship projects.</p>
           </div>
         </div>
         <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:12px;">
-          <div class="stat-box"><div class="stat-num">8.4</div><div class="stat-lbl">CGPA</div></div>
-          <div class="stat-box"><div class="stat-num">MCA</div><div class="stat-lbl">Degree</div></div>
+          <div class="stat-box"><div class="stat-num">8.47</div><div class="stat-lbl">CGPA</div></div>
+          <div class="stat-box"><div class="stat-num">MCA</div><div class="stat-lbl">AI, ML &amp; DS</div></div>
         </div>
       </div>
 
       <div class="col-pad-r" style="padding-left:18px; padding-bottom:14px;">
-        <div class="tag mb-2">Undergraduate</div>
+        <div class="tag" style="margin-bottom:6px;">Undergraduate</div>
         <div class="tl-item">
           <div class="tl-date">2021 — 2024</div>
           <div class="tl-title">Bachelor of Computer Applications (BCA)</div>
-          <div class="tl-org">Bangalore Institute of Management Studies, Bangalore, India</div>
+          <div class="tl-org">Bangalore Institute of Management Studies, Bengaluru, India</div>
           <div class="body">
-            <p>Comprehensive foundation in programming, database management, web technologies, software engineering, and information systems. Graduated First Class with distinction in Data Structures and Algorithms.</p>
-            <p>Undergraduate coursework established the technical fundamentals — C, Java, Python, SQL, and web development — that underpin Vijay's ability to move fluently across the full technology stack in his professional roles.</p>
+            <p>Major in Computer Application Development and Database Management Systems (DBMS). Built strong foundations in SQL, Python, web technologies, and structured data analysis.</p>
           </div>
         </div>
         <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:12px;">
-          <div class="stat-box"><div class="stat-num">7.4</div><div class="stat-lbl">CGPA</div></div>
-          <div class="stat-box"><div class="stat-num">BCA</div><div class="stat-lbl">Degree</div></div>
+          <div class="stat-box"><div class="stat-num">7.41</div><div class="stat-lbl">CGPA</div></div>
+          <div class="stat-box"><div class="stat-num">BCA</div><div class="stat-lbl">Dev &amp; DBMS</div></div>
         </div>
       </div>
 
@@ -1011,32 +955,32 @@ body::after {
   ══════════════════════════════════════ -->
   <div class="fold" style="margin:20px 0;"></div>
   <section id="contact">
-    <div class="sec-head mb-2"><h2>✦ Editorial Desk — Get In Touch ✦</h2></div>
-    <div class="rule-thick mb-3"></div>
+    <div class="sec-head" style="margin-bottom:8px;"><h2>✦ Editorial Desk — Get In Touch ✦</h2></div>
+    <div class="rule-thick" style="margin-bottom:14px;"></div>
 
     <div class="cols-3 reveal">
 
       <div class="br col-pad-l" style="padding-right:18px;">
-        <div class="tag mb-2">Direct Lines</div>
+        <div class="tag" style="margin-bottom:6px;">Direct Lines</div>
         <div class="contact-item">
           <strong>Electronic Mail</strong>
-          <a href="mailto:vijayappugowda@gmail.com">vijayappugowda@gmail.com</a>
+          <a href="mailto:vijaykumarbs200227@gmail.com">vijaykumarbs200227@gmail.com</a>
         </div>
         <div class="contact-item" style="margin-top:8px;">
           <strong>Mobile / WhatsApp</strong>
-          <span>+91 9513057757</span>
+          <span>+91 95130 57757</span>
         </div>
         <div class="contact-item" style="margin-top:8px;">
-          <strong>Location</strong>
-          <span>Bangalore, Karnataka, India</span>
+          <strong>Location &amp; Languages</strong>
+          <span>Bengaluru, Karnataka (English, Kannada, Hindi)</span>
         </div>
         <div style="margin-top:16px;">
-          <a href="mailto:vijayappugowda@gmail.com" class="btn-news">✦ Send a Message ✦</a>
+          <a href="mailto:vijaykumarbs200227@gmail.com" class="btn-news">✦ Send a Message ✦</a>
         </div>
       </div>
 
       <div class="br col-pad" style="padding-bottom:14px;">
-        <div class="tag mb-2">Professional Networks</div>
+        <div class="tag" style="margin-bottom:6px;">Professional Networks</div>
         <div class="contact-item">
           <strong>LinkedIn Profile</strong>
           <a href="https://linkedin.com/in/vijay-kumar-b-s" target="_blank">linkedin.com/in/vijay-kumar-b-s</a>
@@ -1046,21 +990,20 @@ body::after {
           <a href="https://github.com/vijaykumar-bs" target="_blank">github.com/vijaykumar-bs</a>
         </div>
         <div class="pullquote" style="font-size:.75rem; margin-top:16px; padding:8px 12px;">
-          "Open to Data Analyst, Business Analyst &amp; BI Developer opportunities — Bangalore &amp; Remote"
+          "Open to Marketing &amp; SEO Analyst, Data Analyst, MIS &amp; CRM Operations roles in Bengaluru"
         </div>
       </div>
 
       <div class="col-pad-r" style="padding-left:18px;">
-        <div class="tag mb-2">Availability Notice</div>
+        <div class="tag" style="margin-bottom:6px;">Availability Notice</div>
         <div class="body" style="margin-bottom:14px;">
-          <p>Vijay Kumar B S is actively available for full-time roles in Data Analytics, Business Intelligence, and related fields. He is open to on-site positions in Bangalore as well as remote and hybrid engagements.</p>
-          <p>Recruiters and hiring managers are encouraged to reach out directly via email or LinkedIn for the fastest response.</p>
+          <p>Vijay Kumar B S is immediately available for full-time opportunities in Digital Marketing Analytics, SEO Analysis, CRM/MIS Operations, and Business Data Analytics in Bengaluru.</p>
+          <p>Hiring managers and recruiters are welcome to reach out directly via email, phone, or WhatsApp for a prompt response.</p>
         </div>
-        <!-- Ornament -->
         <div style="border:2px double var(--rule); padding:14px; text-align:center; background:var(--paper2);">
           <div style="font-family:'Times New Roman',Times,serif; font-size:1.3rem; font-weight:900; color:var(--ink); line-height:1; margin-bottom:6px; opacity:.6; letter-spacing:.1em;">VIJAY KUMAR B S</div>
           <div style="font-size:.56rem; letter-spacing:.18em; text-transform:uppercase; color:var(--gray);">
-            ✦ &nbsp; Portfolio of Record · 2026 &nbsp; ✦
+            ✦ &nbsp; Portfolio of Record · Dec 2026 &nbsp; ✦
           </div>
         </div>
       </div>
@@ -1075,10 +1018,10 @@ body::after {
 <footer class="footer">
   <span>Vijay Kumar B S · Portfolio 2026</span>
   <span style="font-family:'Times New Roman',Times,serif; font-style:italic; font-size:.75rem; text-transform:none; letter-spacing:0;">
-    "Transforming Complex Data Into Business Decisions"
+    "Turning Campaign Metrics, CRM Logs &amp; Raw Data Into Actionable Growth"
   </span>
   <span>
-    <a href="mailto:vijayappugowda@gmail.com">vijayappugowda@gmail.com</a>
+    <a href="mailto:vijaykumarbs200227@gmail.com">vijaykumarbs200227@gmail.com</a>
     &nbsp;·&nbsp;
     <a href="https://linkedin.com/in/vijay-kumar-b-s" target="_blank">LinkedIn</a>
     &nbsp;·&nbsp;
