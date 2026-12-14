@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vijay Kumar B S — Marketing, SEO & Data Analyst Portfolio</title>
+<title>Vijay Kumar B S — Marketing, SEO &amp; Data Analyst Portfolio</title>
 
 <style>
 :root {
@@ -21,7 +21,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; margin:0; padding:0; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; overflow-x: hidden; }
 
 body {
   background: #b8a888;
@@ -30,6 +30,8 @@ body {
   );
   font-family: 'Times New Roman', Times, serif;
   color: var(--ink);
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
 }
 
 /* ── PAPER GRAIN ── */
@@ -40,14 +42,15 @@ body::after {
   mix-blend-mode: multiply;
 }
 
-/* ── PAGE WRAPPER ── */
+/* ── PAGE WRAPPER (Centered on large desktops, edge-to-edge on mobile) ── */
 .page {
   width: 100%;
-  max-width: none;
-  margin: 0;
+  max-width: 1240px;
+  margin: 0 auto;
   background: var(--paper);
-  box-shadow: none;
-  border: none;
+  box-shadow: 0 0 40px rgba(0,0,0,.22);
+  border-left: 1px solid rgba(46,34,16,.25);
+  border-right: 1px solid rgba(46,34,16,.25);
   animation: unfold .9s cubic-bezier(.16,1,.3,1) both;
 }
 @keyframes unfold {
@@ -76,19 +79,25 @@ body::after {
 .ticker {
   background: var(--ink);
   color: var(--paper);
-  font-size: .6rem;
-  letter-spacing: .14em;
+  font-size: .58rem;
+  letter-spacing: .1em;
   text-transform: uppercase;
-  padding: 5px 24px;
+  padding: 6px 24px;
   display: flex;
   justify-content: space-between;
-  gap: 12px;
-  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+.ticker span {
+  white-space: nowrap;
+}
+.ticker-mid {
+  text-align: center;
 }
 
 .mast-inner {
   text-align: center;
-  padding: 20px 28px 10px;
+  padding: 20px 28px 12px;
   position: relative;
 }
 
@@ -101,7 +110,7 @@ body::after {
 
 .mast-title {
   font-family: 'Times New Roman', Times, serif;
-  font-size: clamp(2.4rem, 6vw, 5rem);
+  font-size: clamp(2rem, 5.5vw, 4.6rem);
   font-weight: 900;
   line-height: 1.05;
   color: var(--ink);
@@ -114,10 +123,10 @@ body::after {
 .mast-tagline {
   font-family: 'Times New Roman', Times, serif;
   font-style: italic;
-  font-size: clamp(.65rem, 1.2vw, .85rem);
+  font-size: clamp(.72rem, 1.2vw, .9rem);
   color: var(--ink3);
-  letter-spacing: .12em;
-  margin-top: 4px;
+  letter-spacing: .08em;
+  margin-top: 6px;
 }
 
 .rule-thick { height:3px; background:var(--rule); margin:8px 0 2px; }
@@ -132,31 +141,36 @@ body::after {
 
 .mast-meta {
   display:flex; justify-content:space-between; align-items:center;
-  font-size:.6rem; letter-spacing:.1em; text-transform:uppercase;
+  font-size:.64rem; letter-spacing:.1em; text-transform:uppercase;
   color: var(--ink3);
-  padding: 3px 0;
+  padding: 4px 0;
+  gap: 8px;
 }
 
 /* ══════════════════════════════════════
-   NAVIGATION BAR
+   NAVIGATION BAR (Sticky & Mobile-Swipeable)
 ══════════════════════════════════════ */
 .nav-bar {
   background: var(--ink);
   display: flex;
   justify-content: center;
   gap: 0;
-  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid rgba(255,255,255,.15);
 }
 .nav-bar a {
   color: var(--paper);
-  font-size: .58rem;
-  letter-spacing: .18em;
+  font-size: .64rem;
+  letter-spacing: .16em;
   text-transform: uppercase;
   text-decoration: none;
-  padding: 7px 18px;
+  padding: 10px 18px;
   border-right: 1px solid rgba(255,255,255,.15);
   transition: background .2s;
   font-family: 'Times New Roman', Times, serif;
+  white-space: nowrap;
 }
 .nav-bar a:first-child { border-left: 1px solid rgba(255,255,255,.15); }
 .nav-bar a:hover { background: var(--red); }
@@ -164,13 +178,11 @@ body::after {
 /* ══════════════════════════════════════
    LAYOUT UTILITIES
 ══════════════════════════════════════ */
-.wrap { padding: 0 28px 28px; }
+.wrap { padding: 0 28px 32px; }
 
-.cols-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0; }
-.cols-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
-.cols-2-1 { display: grid; grid-template-columns: 2fr 1fr; gap: 0; }
-.cols-1-2 { display: grid; grid-template-columns: 1fr 2fr; gap: 0; }
-.cols-3-2 { display: grid; grid-template-columns: 3fr 2fr; gap: 0; }
+.cols-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; }
+.cols-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; }
+.cols-2-1 { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 0; }
 
 .col-pad { padding: 0 18px; }
 .col-pad-l { padding: 0 18px 0 0; }
@@ -186,55 +198,50 @@ body::after {
 ══════════════════════════════════════ */
 .hed-xl {
   font-family: 'Times New Roman', Times, serif;
-  font-size: clamp(1.9rem, 3.8vw, 3rem);
-  font-weight: 900; line-height: 1.02;
+  font-size: clamp(1.65rem, 3.4vw, 2.85rem);
+  font-weight: 900; line-height: 1.06;
   color: var(--ink);
 }
 .hed-lg {
   font-family: 'Times New Roman', Times, serif;
-  font-size: clamp(1.3rem, 2.5vw, 1.9rem);
-  font-weight: 700; line-height: 1.08;
+  font-size: clamp(1.25rem, 2.2vw, 1.8rem);
+  font-weight: 700; line-height: 1.12;
   color: var(--ink);
 }
 .hed-md {
   font-family: 'Times New Roman', Times, serif;
-  font-size: clamp(1rem, 1.8vw, 1.3rem);
-  font-weight: 700; line-height: 1.12;
+  font-size: clamp(1.05rem, 1.6vw, 1.3rem);
+  font-weight: 700; line-height: 1.16;
   color: var(--ink);
-}
-.hed-sm {
-  font-family: 'Times New Roman', Times, serif;
-  font-size: .95rem; font-weight: 700;
-  line-height: 1.2; color: var(--ink);
 }
 
 .deck {
   font-family: 'Times New Roman', Times, serif;
   font-style: italic;
-  font-size: clamp(.75rem, 1.2vw, .92rem);
+  font-size: clamp(.82rem, 1.2vw, .95rem);
   color: var(--ink3); line-height: 1.5;
-  margin: 4px 0 6px;
+  margin: 6px 0 8px;
 }
 
 .byline {
-  font-size: .57rem; letter-spacing: .14em;
+  font-size: .62rem; letter-spacing: .12em;
   text-transform: uppercase; color: var(--gray);
-  padding-bottom: 5px; margin-bottom: 6px;
+  padding-bottom: 6px; margin-bottom: 8px;
   border-bottom: 1px solid var(--rule);
 }
 
 .body {
-  font-size: .75rem; line-height: 1.8;
+  font-size: .82rem; line-height: 1.78;
   color: var(--ink2); text-align: justify;
   hyphens: auto;
 }
-.body p { margin-bottom: .5rem; }
+.body p { margin-bottom: .65rem; }
 
 .dropcap::first-letter {
   font-family: 'Times New Roman', Times, serif;
-  font-size: 4.4em; font-weight: 900;
-  float: left; line-height: .74;
-  margin: .07em .07em 0 0;
+  font-size: 4.1em; font-weight: 900;
+  float: left; line-height: .78;
+  margin: .06em .09em 0 0;
   color: var(--ink);
 }
 
@@ -243,23 +250,19 @@ body::after {
 ══════════════════════════════════════ */
 .tag {
   display: inline-block;
-  font-size: .52rem; letter-spacing: .18em;
+  font-size: .58rem; letter-spacing: .16em;
   text-transform: uppercase;
   background: var(--ink); color: var(--paper);
-  padding: 2px 7px; margin-bottom: 5px;
+  padding: 3px 8px; margin-bottom: 6px;
   font-family: 'Times New Roman', Times, serif;
 }
 .tag.red { background: var(--red); }
-.tag.outline {
-  background: transparent; color: var(--ink);
-  border: 1px solid var(--ink);
-}
 
 .pill {
   display: inline-block;
-  font-size: .6rem; color: var(--ink2);
+  font-size: .66rem; color: var(--ink2);
   border: 1px solid var(--rule);
-  padding: 2px 8px; margin: 2px 3px 2px 0;
+  padding: 3px 8px; margin: 3px 4px 3px 0;
   font-family: 'Times New Roman', Times, serif;
 }
 
@@ -269,11 +272,11 @@ body::after {
 .pullquote {
   border-top: 3px solid var(--rule);
   border-bottom: 3px solid var(--rule);
-  padding: 10px 16px;
+  padding: 12px 16px;
   margin: 14px 0;
   font-family: 'Times New Roman', Times, serif;
   font-style: italic;
-  font-size: clamp(.85rem, 1.3vw, 1.05rem);
+  font-size: clamp(.88rem, 1.3vw, 1.05rem);
   line-height: 1.5; text-align: center;
   color: var(--ink);
 }
@@ -281,20 +284,37 @@ body::after {
 /* ══════════════════════════════════════
    STAT BOXES
 ══════════════════════════════════════ */
+.stat-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 14px;
+}
+.stat-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+.stat-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 12px;
+}
 .stat-box {
   border: 1px solid var(--rule);
-  padding: 10px 8px; text-align: center;
+  padding: 10px 6px; text-align: center;
   background: var(--paper2);
 }
 .stat-num {
   font-family: 'Times New Roman', Times, serif;
-  font-size: 1.7rem; font-weight: 900;
-  color: var(--red); line-height: 1;
+  font-size: 1.55rem; font-weight: 900;
+  color: var(--red); line-height: 1.05;
 }
 .stat-lbl {
-  font-size: .52rem; letter-spacing: .1em;
+  font-size: .56rem; letter-spacing: .08em;
   text-transform: uppercase; color: var(--gray);
-  margin-top: 3px;
+  margin-top: 4px;
 }
 
 /* ══════════════════════════════════════
@@ -302,15 +322,15 @@ body::after {
 ══════════════════════════════════════ */
 .box {
   border: 1px solid var(--rule);
-  padding: 12px 14px;
+  padding: 14px;
   background: var(--paper2);
 }
 .box-title {
   font-family: 'Times New Roman', Times, serif;
-  font-size: .65rem; font-weight: 700;
-  letter-spacing: .18em; text-transform: uppercase;
+  font-size: .68rem; font-weight: 700;
+  letter-spacing: .16em; text-transform: uppercase;
   border-bottom: 1px solid var(--rule);
-  padding-bottom: 4px; margin-bottom: 9px;
+  padding-bottom: 5px; margin-bottom: 9px;
   color: var(--ink);
 }
 
@@ -323,28 +343,69 @@ body::after {
   margin-bottom: 16px;
 }
 .tl-date {
-  font-size: .55rem; letter-spacing: .14em;
+  font-size: .6rem; letter-spacing: .14em;
   text-transform: uppercase; color: var(--ink);
-  margin-bottom: 1px;
+  margin-bottom: 2px;
 }
 .tl-title {
   font-family: 'Times New Roman', Times, serif;
-  font-size: .95rem; font-weight: 700;
-  line-height: 1.2; color: var(--ink);
+  font-size: 1.05rem; font-weight: 700;
+  line-height: 1.25; color: var(--ink);
 }
 .tl-org {
-  font-size: .68rem; font-style: italic;
-  color: var(--gray); margin-bottom: 5px;
+  font-size: .76rem; font-style: italic;
+  color: var(--gray); margin-bottom: 6px;
 }
 
 /* ══════════════════════════════════════
    SKILLS COLUMN
 ══════════════════════════════════════ */
 .skill-item {
-  font-size: .68rem; line-height: 2;
+  font-size: .76rem; line-height: 1.95;
   color: var(--ink2);
 }
-.skill-item::before { content: '◆ '; font-size: .45em; color: var(--ink); }
+.skill-item::before { content: '◆ '; font-size: .5em; color: var(--ink); }
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+}
+.skills-col-1 { border-right: 1px solid var(--rule); padding-right: 22px; }
+.skills-col-2 { border-right: 1px solid var(--rule); padding: 0 22px; }
+.skills-col-3 { padding-left: 22px; }
+
+.sk-head {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: .66rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+.sk-rule {
+  height: 1px;
+  background: var(--ink);
+  margin-bottom: 7px;
+  opacity: .35;
+}
+.sk-item {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: .78rem;
+  line-height: 1.9;
+  color: var(--ink2);
+  padding-left: 12px;
+  position: relative;
+}
+.sk-item::before {
+  content: '·';
+  position: absolute;
+  left: 0;
+  color: var(--ink);
+  font-size: 1.1em;
+  line-height: 1.9;
+}
 
 /* ══════════════════════════════════════
    PROJECT CARDS
@@ -361,9 +422,10 @@ body::after {
 }
 .project-num {
   font-family: 'Times New Roman', Times, serif;
-  font-size: 4rem; font-weight: 900;
+  font-size: 3.6rem; font-weight: 900;
   color: rgba(0,0,0,.06); line-height: 1;
-  position: absolute; top: -4px; right: 6px;
+  position: absolute; top: -2px; right: 8px;
+  pointer-events: none;
 }
 
 /* ══════════════════════════════════════
@@ -377,16 +439,16 @@ body::after {
 .sec-head::before, .sec-head::after {
   content:'';
   position:absolute; top:50%;
-  height:1px; background:var(--rule); width:30%;
+  height:1px; background:var(--rule); width:26%;
 }
 .sec-head::before { left:0; }
 .sec-head::after  { right:0; }
 .sec-head h2 {
   display:inline-block;
   font-family:'Times New Roman',Times,serif;
-  font-size:.62rem; letter-spacing:.3em;
+  font-size:.68rem; letter-spacing:.26em;
   text-transform:uppercase;
-  background:var(--paper); padding:0 16px;
+  background:var(--paper); padding:0 14px;
   position:relative; color:var(--ink);
 }
 
@@ -410,14 +472,15 @@ body::after {
 /* ══════════════════════════════════════
    CONTACT
 ══════════════════════════════════════ */
-.contact-item { margin-bottom: 7px; }
+.contact-item { margin-bottom: 9px; word-break: break-word; }
 .contact-item strong {
-  display:block; font-size:.54rem;
+  display:block; font-size:.58rem;
   letter-spacing:.14em; text-transform:uppercase;
   color:var(--gray);
+  margin-bottom: 2px;
 }
 .contact-item a, .contact-item span {
-  font-size:.72rem; color:var(--ink);
+  font-size:.8rem; color:var(--ink);
   text-decoration:none;
   border-bottom:1px dotted var(--gray);
 }
@@ -429,8 +492,8 @@ body::after {
 .btn-news {
   display:inline-block;
   background:var(--ink); color:var(--paper);
-  font-size:.58rem; letter-spacing:.2em;
-  text-transform:uppercase; padding:9px 22px;
+  font-size:.64rem; letter-spacing:.18em;
+  text-transform:uppercase; padding:11px 22px;
   text-decoration:none; font-family:'Times New Roman',Times,serif;
   border:none; cursor:pointer; transition:background .2s;
 }
@@ -442,13 +505,13 @@ body::after {
 .footer {
   background:var(--ink);
   color:var(--paper);
-  padding:10px 28px;
+  padding:14px 28px;
   display:flex; justify-content:space-between; align-items:center;
-  flex-wrap:wrap; gap:6px;
-  font-size:.58rem; letter-spacing:.1em; text-transform:uppercase;
+  flex-wrap:wrap; gap:8px;
+  font-size:.62rem; letter-spacing:.1em; text-transform:uppercase;
   font-family:'Times New Roman',Times,serif;
 }
-.footer a { color:var(--paper); opacity:.7; text-decoration:none; }
+.footer a { color:var(--paper); opacity:.8; text-decoration:none; }
 .footer a:hover { opacity:1; }
 
 /* ══════════════════════════════════════
@@ -461,59 +524,109 @@ body::after {
 .reveal.on { opacity:1; transform:translateY(0); }
 
 /* ══════════════════════════════════════
-   SKILLS GRID
+   TABLET & MOBILE RESPONSIVE BREAKPOINTS
 ══════════════════════════════════════ */
-.sk-head {
-  font-family: 'Times New Roman', Times, serif;
-  font-size: .6rem;
-  font-weight: 700;
-  letter-spacing: .18em;
-  text-transform: uppercase;
-  color: var(--ink);
-  margin-bottom: 4px;
-}
-.sk-rule {
-  height: 1px;
-  background: var(--ink);
-  margin-bottom: 7px;
-  opacity: .35;
-}
-.sk-item {
-  font-family: 'Times New Roman', Times, serif;
-  font-size: .72rem;
-  line-height: 1.9;
-  color: var(--ink2);
-  padding-left: 10px;
-  position: relative;
-}
-.sk-item::before {
-  content: '·';
-  position: absolute;
-  left: 0;
-  color: var(--ink);
-  font-size: 1em;
-  line-height: 1.9;
+@media(max-width:1040px) {
+  .ticker {
+    flex-direction: column;
+    gap: 3px;
+    padding: 6px 14px;
+    text-align: center;
+  }
+  .ticker span {
+    white-space: normal;
+  }
 }
 
-/* ══════════════════════════════════════
-   RESPONSIVE
-══════════════════════════════════════ */
 @media(max-width:900px) {
-  .cols-3, .cols-2, .cols-2-1, .cols-1-2, .cols-3-2 {
+  .page {
+    box-shadow: none;
+    border: none;
+  }
+  .cols-3, .cols-2, .cols-2-1 {
     grid-template-columns: 1fr;
   }
-  .br, .bl { border:none; }
-  .col-pad, .col-pad-l, .col-pad-r { padding:0; }
-  .wrap { padding:0 16px 20px; }
-  .project-num { font-size:2.5rem; }
-  #skills .skills-grid { grid-template-columns: 1fr !important; }
-  #skills .skills-col { border-right: none !important; padding: 0 !important; margin-bottom: 16px; }
+  .br, .bl { border-right: none; border-left: none; }
+  .col-pad, .col-pad-l, .col-pad-r {
+    padding: 0 0 22px 0 !important;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .cols-2 > div:last-child,
+  .cols-3 > div:last-child,
+  .cols-2-1 > div:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0 !important;
+  }
+  .wrap { padding: 0 20px 24px; }
+  .project-num { font-size: 2.6rem; }
+
+  .skills-grid { grid-template-columns: 1fr; }
+  .skills-col-1, .skills-col-2, .skills-col-3 {
+    border-right: none;
+    padding: 0 0 14px 0;
+    margin-bottom: 14px;
+    border-bottom: 1px dotted var(--rule);
+  }
+  .skills-col-3 {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+  .sec-head::before, .sec-head::after { width: 16%; }
 }
+
 @media(max-width:600px) {
-  .ticker { font-size:.5rem; }
-  .mast-meta { flex-direction:column; gap:2px; text-align:center; }
-  .nav-bar a { padding:6px 10px; font-size:.5rem; }
-  .sec-head::before, .sec-head::after { width:12%; }
+  .ticker {
+    font-size: .54rem;
+    padding: 6px 14px;
+  }
+  .mast-inner { padding: 16px 14px 10px; }
+  .mast-ornament { letter-spacing: .5em; }
+  .mast-meta { flex-direction: column; gap: 3px; text-align: center; }
+
+  /* Swipeable mobile nav bar */
+  .nav-bar {
+    justify-content: flex-start;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .nav-bar::-webkit-scrollbar { display: none; }
+  .nav-bar a {
+    padding: 11px 14px;
+    font-size: .58rem;
+    flex: 0 0 auto;
+  }
+
+  .wrap { padding: 0 14px 22px; }
+
+  /* Left-align body copy on narrow screens to avoid wide word gaps */
+  .body {
+    font-size: .88rem;
+    line-height: 1.72;
+    text-align: left;
+    hyphens: none;
+  }
+  .dropcap::first-letter { font-size: 3.4em; }
+
+  /* 2x2 stat grid on small phones */
+  .stat-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stat-num { font-size: 1.35rem; }
+
+  .sec-head::before, .sec-head::after { display: none; }
+  .sec-head h2 { padding: 0; letter-spacing: .18em; font-size: .64rem; }
+
+  .project-card:hover { transform: none; box-shadow: none; }
+  .btn-news { display: block; width: 100%; text-align: center; }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+    padding: 14px;
+    gap: 6px;
+  }
 }
 </style>
 </head>
@@ -525,7 +638,7 @@ body::after {
 <header class="masthead">
   <div class="ticker">
     <span>Portfolio 2026 · Marketing, SEO &amp; Data Analyst</span>
-    <span>★ SQL · Power BI · Excel · SEO Audits · Meta Ads · EspoCRM · Python · HTML5/CSS3 ★</span>
+    <span class="ticker-mid">★ SQL · Power BI · Excel · SEO · Meta Ads · EspoCRM · Python · HTML5/CSS3 ★</span>
     <span>Bengaluru, India</span>
   </div>
   <div class="mast-inner">
@@ -536,7 +649,7 @@ body::after {
     <div class="rule-thin" style="margin:0 0 8px;"></div>
     <div class="mast-meta">
       <span>Bengaluru, Karnataka, India</span>
-      <span style="font-family:'Times New Roman',Times,serif; font-style:italic; font-size:.78rem; text-transform:none; letter-spacing:0;">
+      <span style="font-family:'Times New Roman',Times,serif; font-style:italic; font-size:.82rem; text-transform:none; letter-spacing:0;">
         Vijay Kumar B S &nbsp;·&nbsp; Marketing, SEO &amp; Data Analyst
       </span>
       <span>Special Edition · December 2026</span>
@@ -547,7 +660,7 @@ body::after {
 </header>
 
 <!-- NAV -->
-<nav class="nav-bar">
+<nav class="nav-bar" aria-label="Portfolio Sections">
   <a href="#summary">Summary</a>
   <a href="#experience">Experience</a>
   <a href="#projects">Projects</a>
@@ -578,7 +691,7 @@ body::after {
 
         <!-- Quote rule -->
         <div style="border-left:4px solid var(--red); padding-left:12px; margin-bottom:12px;">
-          <div style="font-family:'Times New Roman',Times,serif; font-size:clamp(1rem,1.6vw,1.25rem); font-weight:700; color:var(--ink); line-height:1.3;">
+          <div style="font-family:'Times New Roman',Times,serif; font-size:clamp(1rem,1.6vw,1.25rem); font-weight:700; color:var(--ink); line-height:1.35;">
             "Data-driven marketing meets technical precision — from HTML audits and CRM validation to SQL and Power BI reporting."
           </div>
         </div>
@@ -590,7 +703,7 @@ body::after {
         </div>
 
         <!-- STAT ROW -->
-        <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-top:14px;">
+        <div class="stat-grid-4">
           <div class="stat-box"><div class="stat-num">50+</div><div class="stat-lbl">SME CRM Datasets</div></div>
           <div class="stat-box"><div class="stat-num">50K+</div><div class="stat-lbl">Records Analysed</div></div>
           <div class="stat-box"><div class="stat-num">40%</div><div class="stat-lbl">Reporting Saved</div></div>
@@ -615,7 +728,7 @@ body::after {
           <div class="skill-item">Automated Security &amp; BI Pipelines</div>
         </div>
 
-        <div class="pullquote" style="font-size:.82rem; padding:8px 10px; margin:0 0 12px;">
+        <div class="pullquote" style="font-size:.86rem; padding:10px; margin:0 0 12px;">
           "Clean CRM records, sharp SEO audits, and clear dashboards turn ad spend into predictable pipeline."
         </div>
 
@@ -627,18 +740,18 @@ body::after {
           </div>
           <div class="contact-item">
             <strong>Telephone / WhatsApp</strong>
-            <span>+91 95130 57757</span>
+            <a href="tel:+919513057757">+91 95130 57757</a>
           </div>
           <div class="contact-item">
             <strong>LinkedIn</strong>
-            <a href="https://linkedin.com/in/vijay-kumar-b-s" target="_blank">linkedin.com/in/vijay-kumar-b-s</a>
+            <a href="https://linkedin.com/in/vijay-kumar-b-s" target="_blank" rel="noopener">linkedin.com/in/vijay-kumar-b-s</a>
           </div>
           <div class="contact-item">
             <strong>GitHub</strong>
-            <a href="https://github.com/vijaykumar-bs" target="_blank">github.com/vijaykumar-bs</a>
+            <a href="https://github.com/vijaykumar-bs" target="_blank" rel="noopener">github.com/vijaykumar-bs</a>
           </div>
           <div style="text-align:center; margin-top:12px;">
-            <a href="mailto:vijaykumarbs200227@gmail.com" class="btn-news" style="font-size:.55rem;">✦ Get In Touch ✦</a>
+            <a href="mailto:vijaykumarbs200227@gmail.com" class="btn-news">✦ Get In Touch ✦</a>
           </div>
         </div>
       </div>
@@ -671,12 +784,12 @@ body::after {
         </div>
 
         <div class="rule-double" style="margin:14px 0;"></div>
-        <div class="pullquote" style="font-size:.8rem; padding:8px 12px;">
+        <div class="pullquote" style="font-size:.84rem; padding:10px 12px;">
           "Reduced manual reporting effort by ~40% across 50+ SME datasets using SQL, Excel &amp; Power BI"
         </div>
 
         <div style="margin-top:10px;">
-          <div style="font-size:.55rem; letter-spacing:.16em; border-bottom:1px solid var(--rule); padding-bottom:3px; margin-bottom:8px; text-transform:uppercase; font-weight:700; color:var(--ink);">Key Responsibilities</div>
+          <div style="font-size:.6rem; letter-spacing:.14em; border-bottom:1px solid var(--rule); padding-bottom:4px; margin-bottom:8px; text-transform:uppercase; font-weight:700; color:var(--ink);">Key Responsibilities</div>
           <span class="pill">Meta Ads Reporting</span>
           <span class="pill">SEO Keyword Tracking</span>
           <span class="pill">EspoCRM Validation</span>
@@ -712,7 +825,7 @@ body::after {
 
         <div style="margin-top:16px; border:1px solid var(--rule); padding:14px; text-align:center; background:var(--paper3);">
           <div style="font-family:'Times New Roman',Times,serif; font-size:1.8rem; color:var(--ink); opacity:.25; line-height:1; margin-bottom:6px;">VK</div>
-          <div style="font-family:'Times New Roman',Times,serif; font-style:italic; font-size:.78rem; color:var(--ink3); line-height:1.5;">
+          <div style="font-family:'Times New Roman',Times,serif; font-style:italic; font-size:.82rem; color:var(--ink3); line-height:1.5;">
             Technical web fluency + analytical rigor.<br>Built for modern SEO, CRM, and data-driven teams.
           </div>
         </div>
@@ -729,7 +842,7 @@ body::after {
     <div class="sec-head" style="margin-bottom:8px;"><h2>✦ Project Dispatches — Key Works ✦</h2></div>
     <div class="rule-thick" style="margin-bottom:14px;"></div>
 
-    <!-- PROJECT ROW 1: Customer Churn + Sales BI (2-col) -->
+    <!-- PROJECT ROW 1: Customer Churn + Airbnb (2-col) -->
     <div class="cols-2 reveal" style="margin-bottom:14px;">
 
       <!-- P1 -->
@@ -744,7 +857,7 @@ body::after {
           <p>Trained a predictive churn classification model in Python and built an interactive Power BI retention dashboard highlighting key churn drivers — enabling targeted customer retention interventions.</p>
         </div>
         <div class="rule-thin" style="margin:10px 0;"></div>
-        <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:6px;">
+        <div class="stat-grid-3">
           <div class="stat-box"><div class="stat-num" style="font-size:1.2rem;">7K+</div><div class="stat-lbl">Customer Rows</div></div>
           <div class="stat-box"><div class="stat-num" style="font-size:1.2rem;">SQL</div><div class="stat-lbl">BigQuery Pipeline</div></div>
           <div class="stat-box"><div class="stat-num" style="font-size:1.2rem;">BI</div><div class="stat-lbl">Retention KPI</div></div>
@@ -766,7 +879,7 @@ body::after {
           <p>Created geo-spatial zip-code-level maps visualising average price, revenue concentration, and listing density — translating raw marketplace data into clear visual intelligence for pricing strategy.</p>
         </div>
         <div class="rule-thin" style="margin:10px 0;"></div>
-        <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:6px;">
+        <div class="stat-grid-3">
           <div class="stat-box"><div class="stat-num" style="font-size:1.2rem;">80K+</div><div class="stat-lbl">Listings</div></div>
           <div class="stat-box"><div class="stat-num" style="font-size:1.2rem;">3</div><div class="stat-lbl">Joined Tables</div></div>
           <div class="stat-box"><div class="stat-num" style="font-size:1.2rem;">Maps</div><div class="stat-lbl">Geo-Spatial</div></div>
@@ -840,10 +953,10 @@ body::after {
     <div class="sec-head" style="margin-bottom:8px;"><h2>✦ Technical Skills Register ✦</h2></div>
     <div class="rule-thick" style="margin-bottom:14px;"></div>
 
-    <div class="skills-grid reveal" style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:0;">
+    <div class="skills-grid reveal">
 
       <!-- COL 1 -->
-      <div class="skills-col" style="border-right:1px solid var(--rule); padding-right:22px;">
+      <div class="skills-col-1">
         <div style="margin-bottom:18px;">
           <div class="sk-head">Data &amp; Querying</div>
           <div class="sk-rule"></div>
@@ -863,7 +976,7 @@ body::after {
       </div>
 
       <!-- COL 2 -->
-      <div class="skills-col" style="border-right:1px solid var(--rule); padding:0 22px;">
+      <div class="skills-col-2">
         <div style="margin-bottom:18px;">
           <div class="sk-head">Marketing &amp; SEO Analytics</div>
           <div class="sk-rule"></div>
@@ -883,7 +996,7 @@ body::after {
       </div>
 
       <!-- COL 3 -->
-      <div class="skills-col" style="padding-left:22px;">
+      <div class="skills-col-3">
         <div style="margin-bottom:18px;">
           <div class="sk-head">Web &amp; Front-End Basics</div>
           <div class="sk-rule"></div>
@@ -925,7 +1038,7 @@ body::after {
             <p>Specialized in Artificial Intelligence, Machine Learning, and Data Science. Applied statistical modeling, SQL data warehousing, and web application engineering across academic and industry internship projects.</p>
           </div>
         </div>
-        <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:12px;">
+        <div class="stat-grid-2">
           <div class="stat-box"><div class="stat-num">8.47</div><div class="stat-lbl">CGPA</div></div>
           <div class="stat-box"><div class="stat-num">MCA</div><div class="stat-lbl">AI, ML &amp; DS</div></div>
         </div>
@@ -941,7 +1054,7 @@ body::after {
             <p>Major in Computer Application Development and Database Management Systems (DBMS). Built strong foundations in SQL, Python, web technologies, and structured data analysis.</p>
           </div>
         </div>
-        <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:12px;">
+        <div class="stat-grid-2">
           <div class="stat-box"><div class="stat-num">7.41</div><div class="stat-lbl">CGPA</div></div>
           <div class="stat-box"><div class="stat-num">BCA</div><div class="stat-lbl">Dev &amp; DBMS</div></div>
         </div>
@@ -968,7 +1081,7 @@ body::after {
         </div>
         <div class="contact-item" style="margin-top:8px;">
           <strong>Mobile / WhatsApp</strong>
-          <span>+91 95130 57757</span>
+          <a href="tel:+919513057757">+91 95130 57757</a>
         </div>
         <div class="contact-item" style="margin-top:8px;">
           <strong>Location &amp; Languages</strong>
@@ -983,13 +1096,13 @@ body::after {
         <div class="tag" style="margin-bottom:6px;">Professional Networks</div>
         <div class="contact-item">
           <strong>LinkedIn Profile</strong>
-          <a href="https://linkedin.com/in/vijay-kumar-b-s" target="_blank">linkedin.com/in/vijay-kumar-b-s</a>
+          <a href="https://linkedin.com/in/vijay-kumar-b-s" target="_blank" rel="noopener">linkedin.com/in/vijay-kumar-b-s</a>
         </div>
         <div class="contact-item" style="margin-top:8px;">
           <strong>GitHub Repository</strong>
-          <a href="https://github.com/vijaykumar-bs" target="_blank">github.com/vijaykumar-bs</a>
+          <a href="https://github.com/vijaykumar-bs" target="_blank" rel="noopener">github.com/vijaykumar-bs</a>
         </div>
-        <div class="pullquote" style="font-size:.75rem; margin-top:16px; padding:8px 12px;">
+        <div class="pullquote" style="font-size:.8rem; margin-top:16px; padding:10px 12px;">
           "Open to Marketing &amp; SEO Analyst, Data Analyst, MIS &amp; CRM Operations roles in Bengaluru"
         </div>
       </div>
@@ -1001,8 +1114,8 @@ body::after {
           <p>Hiring managers and recruiters are welcome to reach out directly via email, phone, or WhatsApp for a prompt response.</p>
         </div>
         <div style="border:2px double var(--rule); padding:14px; text-align:center; background:var(--paper2);">
-          <div style="font-family:'Times New Roman',Times,serif; font-size:1.3rem; font-weight:900; color:var(--ink); line-height:1; margin-bottom:6px; opacity:.6; letter-spacing:.1em;">VIJAY KUMAR B S</div>
-          <div style="font-size:.56rem; letter-spacing:.18em; text-transform:uppercase; color:var(--gray);">
+          <div style="font-family:'Times New Roman',Times,serif; font-size:1.25rem; font-weight:900; color:var(--ink); line-height:1; margin-bottom:6px; opacity:.65; letter-spacing:.1em;">VIJAY KUMAR B S</div>
+          <div style="font-size:.58rem; letter-spacing:.18em; text-transform:uppercase; color:var(--gray);">
             ✦ &nbsp; Portfolio of Record · Dec 2026 &nbsp; ✦
           </div>
         </div>
@@ -1017,15 +1130,15 @@ body::after {
 <!-- ════════════════════════ FOOTER ════════════════════════ -->
 <footer class="footer">
   <span>Vijay Kumar B S · Portfolio 2026</span>
-  <span style="font-family:'Times New Roman',Times,serif; font-style:italic; font-size:.75rem; text-transform:none; letter-spacing:0;">
+  <span style="font-family:'Times New Roman',Times,serif; font-style:italic; font-size:.8rem; text-transform:none; letter-spacing:0;">
     "Turning Campaign Metrics, CRM Logs &amp; Raw Data Into Actionable Growth"
   </span>
   <span>
     <a href="mailto:vijaykumarbs200227@gmail.com">vijaykumarbs200227@gmail.com</a>
     &nbsp;·&nbsp;
-    <a href="https://linkedin.com/in/vijay-kumar-b-s" target="_blank">LinkedIn</a>
+    <a href="https://linkedin.com/in/vijay-kumar-b-s" target="_blank" rel="noopener">LinkedIn</a>
     &nbsp;·&nbsp;
-    <a href="https://github.com/vijaykumar-bs" target="_blank">GitHub</a>
+    <a href="https://github.com/vijaykumar-bs" target="_blank" rel="noopener">GitHub</a>
   </span>
 </footer>
 
@@ -1041,7 +1154,7 @@ const obs = new IntersectionObserver((entries) => {
       obs.unobserve(e.target);
     }
   });
-}, { threshold: 0.07 });
+}, { threshold: 0.05 });
 els.forEach(el => obs.observe(el));
 
 // Smooth nav highlight
@@ -1050,18 +1163,20 @@ const navLinks = document.querySelectorAll('.nav-bar a');
 window.addEventListener('scroll', () => {
   let current = '';
   sections.forEach(s => {
-    if (window.scrollY >= s.offsetTop - 120) current = s.id;
+    if (window.scrollY >= s.offsetTop - 130) current = s.id;
   });
   navLinks.forEach(a => {
     a.style.background = a.getAttribute('href') === '#' + current ? 'var(--red)' : '';
   });
 });
 
-// Project card hover depth
-document.querySelectorAll('.project-card').forEach(c => {
-  c.addEventListener('mouseenter', () => c.style.background = 'var(--paper2)');
-  c.addEventListener('mouseleave', () => c.style.background = '');
-});
+// Project card hover depth (desktop pointer devices only)
+if (window.matchMedia('(hover: hover)').matches) {
+  document.querySelectorAll('.project-card').forEach(c => {
+    c.addEventListener('mouseenter', () => c.style.background = 'var(--paper2)');
+    c.addEventListener('mouseleave', () => c.style.background = '');
+  });
+}
 </script>
 </body>
 </html>
